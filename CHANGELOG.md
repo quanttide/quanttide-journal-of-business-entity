@@ -1,3 +1,4 @@
+- 归位 2 篇 context 草稿（2026-11-27）：qtclass 1、qtdata 1，原样平移不改写，context 侧仅保留当日日志
 - 归位 5 篇 context 草稿（2026-11-13~11-17）：default 2、qtclass 2、qtconsult 1，原样平移不改写，context 侧仅保留当日日志
 - 归位 20 篇 context 草稿（2026-11-01~11-12）：default 3（含 qtadmin 按分流入）、qtclass 6、qtcloud 5、qtdata 5、qtconsult 1，原样平移不改写，context 侧仅保留当日日志
 - 恢复 qtclass/ 日志 35 篇（2026-08-01~09-24）：撤销 10-29 迁出——实训基地实录回公司日志，default/ 中 7 篇业务设计日志归位 qtclass/（原样无改写），README/AGENTS 口径复原；实训基地日志仓（quanttide-journal-of-training-base）保留各自副本
