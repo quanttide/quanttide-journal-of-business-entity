@@ -1,3 +1,4 @@
+- 归位 6 篇 context 草稿（2026-11-20~11-28）：qtclass 6，原样平移不改写，context 侧仅保留当日日志
 - 归位 2 篇 context 草稿（2026-11-27）：qtclass 1、qtdata 1，原样平移不改写，context 侧仅保留当日日志
 - 归位 5 篇 context 草稿（2026-11-13~11-17）：default 2、qtclass 2、qtconsult 1，原样平移不改写，context 侧仅保留当日日志
 - 归位 20 篇 context 草稿（2026-11-01~11-12）：default 3（含 qtadmin 按分流入）、qtclass 6、qtcloud 5、qtdata 5、qtconsult 1，原样平移不改写，context 侧仅保留当日日志
