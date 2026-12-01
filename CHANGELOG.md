@@ -1,12 +1,16 @@
-- 新增 2 篇 2026-12-01 日志：qtclass（生产实习测评纲领与班务）、qtcloud（营销云上架与云产品定位）——按业务线分拣，脱敏后据生产实习群当日消息写入
-- 新增 qtclass 2026-11-30：生产实习四周课程计划（四产品首周测评、积分制实习证明、班代表大会）——脱敏后据生产实习群当日消息写入
-- 归位 1 篇 context 草稿（2026-11-29）：qtclass 1，原样平移不改写，context 侧仅保留当日日志
-- 归位 6 篇 context 草稿（2026-11-20~11-28）：qtclass 6，原样平移不改写，context 侧仅保留当日日志
-- 归位 2 篇 context 草稿（2026-11-27）：qtclass 1、qtdata 1，原样平移不改写，context 侧仅保留当日日志
-- 归位 5 篇 context 草稿（2026-11-13~11-17）：default 2、qtclass 2、qtconsult 1，原样平移不改写，context 侧仅保留当日日志
-- 归位 20 篇 context 草稿（2026-11-01~11-12）：default 3（含 qtadmin 按分流入）、qtclass 6、qtcloud 5、qtdata 5、qtconsult 1，原样平移不改写，context 侧仅保留当日日志
-- 恢复 qtclass/ 日志 35 篇（2026-08-01~09-24）：撤销 10-29 迁出——实训基地实录回公司日志，default/ 中 7 篇业务设计日志归位 qtclass/（原样无改写），README/AGENTS 口径复原；实训基地日志仓（quanttide-journal-of-training-base）保留各自副本
-- 归位 context 草稿 1 篇：qtadmin 2026-11-06（API 决策实录，按分流入 default/——CONTRIBUTING 明定管理后台不单独立目录），原样平移不改写，context 侧已移出
-- 归位 21 篇 context 草稿（2026-09-29~10-31）：default 3、qtcloud 10、qtconsult 6、qtdata 2，原样平移不改写，context 侧仅保留当日日志
-- 移除 qtclass/ 日志 35 篇（2026-08~09）：实训基地实录整体迁移至实训基地日志仓（quanttide-journal-of-training-base）default/；README/AGENTS 分流规则同步修正
-- 移回 7 篇业务设计日志（2026-08-01~08）：原 qtclass/ 中创始人课堂业务设计思考，归 default/（跨业务思考）
+# 更新日志
+
+本文档记录项目所有重要变更。格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-01
+
+### 新增
+
+- 工作日志库：按业务线分目录收录公司日志 128 篇（2026-08-01 至 2026-12-01），当日日志脱敏后写入
+- qtclass/：量潮课堂与实训基地日志 55 篇
+- qtcloud/：云服务日志 38 篇
+- qtdata/：数据业务日志 13 篇
+- qtconsult/：咨询服务日志 11 篇
+- default/：公司层面事务与跨业务思考日志 11 篇
