@@ -8,6 +8,7 @@
 | qtclass | `qtclass/` | 量潮课堂与实训基地日志 |
 | qtcloud | `qtcloud/` | 云服务日志 |
 | qtdata | `qtdata/` | 数据业务日志 |
+| qtconsult | `qtconsult/` | 咨询服务日志 |
 
 > 已归档目录见 `data/archive/journal/`（default、qtadmin、qtacademics、qtalliance、qtbusiness、qtconsult、qtcrowd、qtopen、qtproduct、qtrecurit 等）。
 
