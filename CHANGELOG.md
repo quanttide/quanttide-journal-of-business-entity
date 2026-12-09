@@ -6,7 +6,7 @@
 
 ### 新增
 
-- 归位 context 草稿日志 16 篇（2026-11-19 至 2026-12-09）：default/ 4 篇（含 qtadmin 按分流归入）、qtclass/ 2 篇、qtcloud/ 7 篇、qtconsult/ 2 篇、qtdata/ 1 篇
+- 归位 context 草稿日志 17 篇（2026-11-19 至 2026-12-09）：default/ 4 篇（含 qtadmin 按分流归入）、qtclass/ 2 篇、qtcloud/ 8 篇、qtconsult/ 2 篇、qtdata/ 1 篇；其中 11-30 账号与支付接入一篇按「产品研发默认归属云体系」落 qtcloud/
 
 ### 变更
 
