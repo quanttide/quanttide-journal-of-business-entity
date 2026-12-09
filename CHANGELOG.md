@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### 新增
+
+- 归位 context 草稿日志 16 篇（2026-11-19 至 2026-12-09）：default/ 4 篇（含 qtadmin 按分流归入）、qtclass/ 2 篇、qtcloud/ 7 篇、qtconsult/ 2 篇、qtdata/ 1 篇
+
 ### 变更
 
 - 提前清理 `org.quanttide.com` 引用：AGENTS 脱敏规则与 08-29 日志改为「组织中心」表述（该域即将下线）
